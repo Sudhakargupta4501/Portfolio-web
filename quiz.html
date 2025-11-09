@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math Quiz Game</title>
+  <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+  <!-- Start Screen -->
+  <div class="container" id="start-screen">
+    <h1>🧮 Math Quiz Game</h1>
+    <p>Challenge your brain — each question has 30 seconds!</p>
+
+    <div class="selectors">
+      <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+
+      <input type="text" id="username" placeholder="Enter your name" />
+      <button id="start-btn">Start</button>
+    </div>
+
+    <p class="tip">Each question = 30s | Total questions = 25</p>
+
+    <!-- 📧 Gmail / Contact Section -->
+    <div class="contact-box">
+      <h3>📩 Contact me regarding </h3>
+      <p>Email: <a href="mailto:Sudhakargupta4501@gmail.com">Sudhakargupta4501@gmail.com</a></p>
+      <button class="email-btn" id="openContactForm">Send Email</button>
+    </div>
+
+    <!-- 📝 Contact Form Section -->
+    <div class="contact-form hidden" id="contactFormSection">
+      <h2>💬 Contact Us</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Gmail" required />
+        <input type="text" id="contact" placeholder="Your Contact Number" required />
+
+        <label for="rating">Rate Us:</label>
+        <div class="rating" id="rating">
+          <span data-value="5">★</span>
+          <span data-value="4">★</span>
+          <span data-value="3">★</span>
+          <span data-value="2">★</span>
+          <span data-value="1">★</span>
+        </div>
+
+        <textarea id="feedback" rows="4" placeholder="Write your feedback..."></textarea>
+
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </div>
+
+    <p class="credits">Built with ❤️ using SIDD</p>
+  </div>
+
+  <!-- Quiz & Result Sections (unchanged) -->
+  <div class="container hidden" id="quiz-screen">
+    <div class="quiz-header">
+      <h2 id="quiz-title">Math Quiz</h2>
+      <div id="progress">Question 1 / 25</div>
+      <div id="timer">⏱ 30s</div>
+    </div>
+    <div id="question-container">
+      <h3 id="question">Loading question...</h3>
+      <div id="answers"></div>
+    </div>
+    <button id="next-btn" class="btn hidden">Next</button>
+  </div>
+
+  <div class="container hidden" id="result-screen">
+    <h2>🎯 Performance Report</h2>
+    <p id="username-display"></p>
+    <p id="final-score"></p>
+    <p id="accuracy"></p>
+    <p id="time-used"></p>
+    <button id="restart-btn" class="btn">Play Again</button>
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
